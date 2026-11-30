@@ -1,8 +1,8 @@
 class Gitree < Formula
   desc "GitKraken-style commit graph for the terminal, built on lazygit's graph renderer"
   homepage "https://github.com/Stratovarius93/gitree"
-  url "https://github.com/Stratovarius93/gitree/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "c3620cd221ac94e78135c08554043c89fa71fcac99018268278f27c9002dc58e"
+  url "https://github.com/Stratovarius93/gitree/archive/refs/tags/v0.9.1.tar.gz"
+  sha256 "e6ff145e83d8f323e374760ca7f8f9759a70831615878f10be43d65dcc9ab7c4"
   license "MIT"
   head "https://github.com/Stratovarius93/gitree.git", branch: "main"
 
